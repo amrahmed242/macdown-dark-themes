@@ -18,10 +18,13 @@ Two themes included:
 - H1 red, H2 orange, H3 yellow, H4 green, H5 cyan, H6 purple
 - Inline code pink, pre blocks on `#21252b`
 
+<img width="1634" height="1081" alt="Screenshot 2026-05-17 at 6 24 57 AM" src="https://github.com/user-attachments/assets/a4d74209-6b76-4a85-86bb-77ee441b6313" />
+
 ### Tomorrow+
 - Background: `#2d2d2d`
 - All headings cyan `#66cccc`
 - Strong orange, em yellow, blockquote salmon
+<img width="1636" height="1070" alt="Screenshot 2026-05-17 at 6 24 40 AM" src="https://github.com/user-attachments/assets/8d06a380-353a-4a34-90db-bc888e2baca1" />
 
 ---
 
